@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Pipe Expansion Calculator",
+  "short_name": "Pipe Expansion",
+  "description": "Offline thermal movement and expansion sizing from your workbook.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f5f8",
+  "theme_color": "#102b41",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
